@@ -6,6 +6,14 @@ authoritative.
 
 ## Start here (handoff, 2026-11-01)
 
+**PROJECT PAUSED (author, 2026-12-01: "this project is finished for now… maybe in the future I will comeback to it").**
+Last state: every part, lobe and nucleus slot is open to everyone (progress.all forced true in sandbox/main.js; the 🔓
+button removed); the Ocean was reset on 2026-11-26 (old one on branch ocean-season-1) and keeps running nightly on GitHub
+by itself (ocean-night.yml); README rewritten with Ocean screenshots (docs/screens/ocean-*.jpg, taken from the live site
+with headless Edge). Open when coming back: no real player release has gone through yet (test one end to end first);
+only Needle Drifter among the house species reacts to being drained (the author raised it on 2026-11-30, then stopped
+the question); ideas waiting: a bigger Ocean, predators for blooms, battles, balance.
+
 **IS A LADDER MATCH FAIR AND A FIGHT? MEASURED (2026-11-13; Fable's review of the ladder plan, author: "yes, great
 insight").** tools/ladder-noise.mjs [--seeds --width --days --each --pool] (+ ladder-noise-worker.mjs: sets
 PARAMS.tank.w before the sim loads): 4 pairings × 10 seeds, 2 days, 2 cells each, a draw within 10%; "contact" = a tube
