@@ -124,7 +124,5 @@ each night (the first Ocean, nights 1–7, is kept on `ocean-season-1`).
 ## Status
 
 **Paused (December 2026).** The Lab and the Ocean are playable and the Ocean keeps running every night on its own. Ideas
-waiting for a return: a bigger Ocean, real predators that keep blooms in check, battles between players' species, and
+waiting for a return: a bigger Ocean, battles between players' species, and
 balancing the species against each other.
-
-Built by a phytoplankton researcher with [Claude](https://claude.com/claude-code).
