@@ -48,6 +48,7 @@ let mission = null;   // the mission being played: { m, i, J: its judge, cell: i
 // mission progress (stars): declared here, before the first design loads, because the slot meter reads it
 const MISSION_KEY = 'tinygod.missions';
 let progress = (() => { try { return Object.assign({ best: {}, all: false }, JSON.parse(localStorage.getItem(MISSION_KEY) || '{}')); } catch (e) { return { best: {}, all: false }; } })();
+progress.all = true;   // every part, lobe and nucleus slot open to everyone (author, 2026-12-01: "make all organelles and functions available"); missions still teach them
 const saveProgress = () => { try { localStorage.setItem(MISSION_KEY, JSON.stringify(progress)); } catch (e) { /* private mode: not kept */ } };
 // For headless page tests (CDP scripts): read the live world and the selected cell; nothing in the page uses it
 window.__tg = { get world() { return world; }, get cell() { return cell; }, get cam() { return cam; }, get arrange() { return arrange; }, hit: (x, y) => arrangeHit({ clientX: x, clientY: y }) };
@@ -4337,7 +4338,6 @@ function syncButtons() {
   $('forcesBtn').classList.toggle('on', forcesOn);
   $('trailBtn').classList.toggle('on', trailOn);
   $('infoBtn').classList.toggle('on', !$('stats').hidden);
-  $('openAllBtn').classList.toggle('on', !!progress.all);
   $('speedBtn').textContent = $('speed').selectedOptions[0].text;
   $('moreBtn').classList.toggle('on', $('barMore').classList.contains('open'));
   $('flipBtn').classList.toggle('on', $('partFlip').checked);
@@ -4676,7 +4676,6 @@ function skipMission() {
   };
   slice();
 }
-$('openAllBtn').onclick = () => { progress.all = !progress.all; saveProgress(); syncChips(); showShape(); };
 showMissions(); syncChips();
 initMatch({ getDesign: () => design, inMission: () => !!mission, leave: leaveMission });
 // The Ocean draws every cell with the Lab's own drawing (author, 2026-11-19: exact, others' species too): ctx and world
