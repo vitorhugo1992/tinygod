@@ -1,0 +1,707 @@
+{
+ "night": 16,
+ "updated": "2026-12-12T17:39:03.198Z",
+ "rules": {
+  "cap": 100,
+  "capSpecies": 25,
+  "arrive": 3,
+  "returnAfter": 3,
+  "releaseEvery": 3,
+  "houseUntil": 12,
+  "boardNights": 7,
+  "wipeouts": 3,
+  "seed": 20261118
+ },
+ "last": {
+  "night": 16,
+  "at": "2026-12-12T17:39:03.198Z",
+  "cells": 93,
+  "minutes": 38.74,
+  "told": [
+   "Azotella returned"
+  ],
+  "clock": 7.4
+ },
+ "rows": [
+  {
+   "name": "Needle Drifter",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "living",
+   "score": 24.53,
+   "cells": 25,
+   "share": 0.696,
+   "growth": 31.97,
+   "kills": 0,
+   "nightsAlive": 16,
+   "returns": null,
+   "extinctions": [],
+   "wipeouts": null,
+   "size": "12 × 196 µm",
+   "parts": {
+    "nucleus": 1,
+    "plastid": 1,
+    "nitroplast": 1,
+    "chamber": 2,
+    "store": 1,
+    "eyespot": 1,
+    "feeler": 1,
+    "tail": 4
+   },
+   "rank": 1
+  },
+  {
+   "name": "Nutricline Bobber",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "living",
+   "score": 24.15,
+   "cells": 25,
+   "share": 0.0662,
+   "growth": 12.62,
+   "kills": 0,
+   "nightsAlive": 16,
+   "returns": null,
+   "extinctions": [],
+   "wipeouts": null,
+   "size": "10 × 70 µm",
+   "parts": {
+    "nucleus": 1,
+    "plastid": 1,
+    "store": 1,
+    "chamber": 1,
+    "eyespot": 1,
+    "feeler": 1,
+    "spine": 2,
+    "tail": 5
+   },
+   "rank": 2
+  },
+  {
+   "name": "Pogella",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "living",
+   "score": 6.83,
+   "cells": 20,
+   "share": 0.1225,
+   "growth": 9.03,
+   "kills": 0,
+   "nightsAlive": 16,
+   "returns": null,
+   "extinctions": [],
+   "wipeouts": null,
+   "size": "28 × 28 µm",
+   "parts": {
+    "lobe": 1,
+    "plastid": 2,
+    "nucleus": 1,
+    "store": 1,
+    "statolith": 1,
+    "eyespot": 1,
+    "feeler": 2,
+    "tail": 8
+   },
+   "rank": 3
+  },
+  {
+   "name": "Noctilla",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "living",
+   "score": 3.89,
+   "cells": 7,
+   "share": 0.0132,
+   "growth": 3.15,
+   "kills": 0,
+   "nightsAlive": 16,
+   "returns": null,
+   "extinctions": [],
+   "wipeouts": null,
+   "size": "20 × 20 µm",
+   "parts": {
+    "eyespot": 3,
+    "tail": 6,
+    "nucleus": 1,
+    "plastid": 2,
+    "store": 1
+   },
+   "rank": 4
+  },
+  {
+   "name": "Cunabella",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "living",
+   "score": 1.78,
+   "cells": 6,
+   "share": 0.0483,
+   "growth": 2.33,
+   "kills": 0,
+   "nightsAlive": 16,
+   "returns": null,
+   "extinctions": [],
+   "wipeouts": null,
+   "size": "30 × 30 µm",
+   "parts": {
+    "lobe": 5,
+    "eyespot": 3,
+    "store": 5,
+    "plastid": 5,
+    "nucleus": 1,
+    "chamber": 1,
+    "partner pad": 2
+   },
+   "rank": 5
+  },
+  {
+   "name": "Laqueella",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "extinct",
+   "score": 1.34,
+   "cells": 0,
+   "share": 0,
+   "growth": 0,
+   "kills": 0,
+   "nightsAlive": 0,
+   "returns": 17,
+   "extinctions": [
+    {
+     "from": 1,
+     "to": 6,
+     "why": "starved"
+    },
+    {
+     "from": 9,
+     "to": 14,
+     "why": "starved"
+    }
+   ],
+   "wipeouts": null,
+   "size": "10 × 54 µm",
+   "parts": {
+    "plastid": 1,
+    "store": 1,
+    "toxin": 1,
+    "nucleus": 1,
+    "pad": 4,
+    "feeler": 2,
+    "tether": 2
+   },
+   "rank": 6
+  },
+  {
+   "name": "Plebella",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "extinct",
+   "score": 1.26,
+   "cells": 0,
+   "share": 0,
+   "growth": 0,
+   "kills": 1,
+   "nightsAlive": 0,
+   "returns": 18,
+   "extinctions": [
+    {
+     "from": 1,
+     "to": 7,
+     "why": "drained by a Ricinella"
+    },
+    {
+     "from": 10,
+     "to": 15,
+     "why": "starved"
+    }
+   ],
+   "wipeouts": null,
+   "size": "8 × 32 µm",
+   "parts": {
+    "plastid": 1,
+    "store": 1,
+    "toxin": 1,
+    "pad": 6
+   },
+   "rank": 7
+  },
+  {
+   "name": "Bloomeater",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "living",
+   "score": 1.23,
+   "cells": 2,
+   "share": 0.0465,
+   "growth": 0.97,
+   "kills": 1,
+   "nightsAlive": 16,
+   "returns": null,
+   "extinctions": [],
+   "wipeouts": null,
+   "size": "24 × 114 µm",
+   "parts": {
+    "nucleus": 1,
+    "plastid": 1,
+    "chamber": 1,
+    "store": 4,
+    "eyespot": 1,
+    "feeler": 1,
+    "mouth": 4
+   },
+   "rank": 8
+  },
+  {
+   "name": "Ricinella",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "living",
+   "score": 1.1,
+   "cells": 1,
+   "share": 0.0026,
+   "growth": 0.37,
+   "kills": 32,
+   "nightsAlive": 6,
+   "returns": null,
+   "extinctions": [
+    {
+     "from": 1,
+     "to": 4,
+     "why": "drained by a Deepdweller II"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "why": "starved"
+    }
+   ],
+   "wipeouts": null,
+   "size": "12 × 66 µm",
+   "parts": {
+    "nucleus": 1,
+    "plastid": 2,
+    "store": 2,
+    "chamber": 2,
+    "eyespot": 1,
+    "feeler": 1,
+    "tube": 4,
+    "pad": 12
+   },
+   "rank": 9
+  },
+  {
+   "name": "Raptilla 2",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "living",
+   "score": 0.58,
+   "cells": 1,
+   "share": 0.0015,
+   "growth": 0.37,
+   "kills": 0,
+   "nightsAlive": 2,
+   "returns": null,
+   "extinctions": [
+    {
+     "from": 1,
+     "to": 3,
+     "why": "drained by a Deepdweller II"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "why": "drained by a Ricinella"
+    },
+    {
+     "from": 10,
+     "to": 12,
+     "why": "drained by a Ricinella"
+    }
+   ],
+   "wipeouts": null,
+   "size": "20 × 20 µm",
+   "parts": {
+    "eyespot": 3,
+    "tail": 6,
+    "nucleus": 1,
+    "plastid": 2,
+    "store": 1,
+    "tube": 1
+   },
+   "rank": 10
+  },
+  {
+   "name": "Vagastella",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "extinct",
+   "score": 0.5,
+   "cells": 0,
+   "share": 0,
+   "growth": 0,
+   "kills": 0,
+   "nightsAlive": 0,
+   "returns": 18,
+   "extinctions": [
+    {
+     "from": 1,
+     "to": 15,
+     "why": "drained by a Ricinella"
+    }
+   ],
+   "wipeouts": null,
+   "size": "14 × 14 µm",
+   "parts": {
+    "lobe": 5,
+    "plastid": 5,
+    "store": 5,
+    "eyespot": 3,
+    "nucleus": 1
+   },
+   "rank": 11
+  },
+  {
+   "name": "Azotella",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "living",
+   "score": 0.33,
+   "cells": 3,
+   "share": 0.0031,
+   "growth": 1,
+   "kills": 0,
+   "nightsAlive": 1,
+   "returns": null,
+   "extinctions": [
+    {
+     "from": 1,
+     "to": 3,
+     "why": "drained by a Ricinella"
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "why": "drained by a Deepdweller II"
+    },
+    {
+     "from": 11,
+     "to": 13,
+     "why": "starved"
+    }
+   ],
+   "wipeouts": null,
+   "size": "14 × 14 µm",
+   "parts": {
+    "lobe": 4,
+    "nucleus": 1,
+    "nitroplast": 1,
+    "plastid": 1,
+    "store": 2,
+    "eyespot": 1,
+    "partner pad": 1
+   },
+   "rank": 12
+  },
+  {
+   "name": "Deepdweller II",
+   "player": "house",
+   "house": true,
+   "version": 1,
+   "status": "extinct",
+   "score": 0.25,
+   "cells": 0,
+   "share": 0,
+   "growth": 0,
+   "kills": 27,
+   "nightsAlive": 0,
+   "returns": 17,
+   "extinctions": [
+    {
+     "from": 1,
+     "to": 4,
+     "why": "starved"
+    },
+    {
+     "from": 7,
+     "to": 14,
+     "why": "drained by a Ricinella"
+    }
+   ],
+   "wipeouts": null,
+   "size": "10 × 82 µm",
+   "parts": {
+    "nucleus": 1,
+    "store": 2,
+    "toxin": 1,
+    "chamber": 1,
+    "plastid": 1,
+    "feeler": 3,
+    "spine": 6,
+    "tube": 2
+   },
+   "rank": 13
+  }
+ ],
+ "bands": [
+  {
+   "night": 1,
+   "s": {
+    "Noctilla": 0.0315,
+    "Plebella": 0.0171,
+    "Nutricline Bobber": 0.0349,
+    "Deepdweller II": 0.081,
+    "Needle Drifter": 0.14,
+    "Laqueella": 0.0453,
+    "Bloomeater": 0.2268,
+    "Raptilla 2": 0.0225,
+    "Pogella": 0.0989,
+    "Vagastella": 0.099,
+    "Cunabella": 0.1375,
+    "Azotella": 0.0202,
+    "Ricinella": 0.0452
+   }
+  },
+  {
+   "night": 2,
+   "s": {
+    "Noctilla": 0.0439,
+    "Plebella": 0.0118,
+    "Nutricline Bobber": 0.0596,
+    "Deepdweller II": 0.1056,
+    "Needle Drifter": 0.1682,
+    "Laqueella": 0.0335,
+    "Bloomeater": 0.142,
+    "Raptilla 2": 0.0191,
+    "Pogella": 0.1356,
+    "Vagastella": 0.1049,
+    "Cunabella": 0.1128,
+    "Azotella": 0.0071,
+    "Ricinella": 0.0559
+   }
+  },
+  {
+   "night": 3,
+   "s": {
+    "Noctilla": 0.0595,
+    "Plebella": 0.0051,
+    "Nutricline Bobber": 0.0295,
+    "Deepdweller II": 0.0394,
+    "Needle Drifter": 0.2821,
+    "Laqueella": 0.0224,
+    "Bloomeater": 0.1763,
+    "Pogella": 0.1757,
+    "Vagastella": 0.0408,
+    "Cunabella": 0.1366,
+    "Ricinella": 0.0327
+   }
+  },
+  {
+   "night": 4,
+   "s": {
+    "Noctilla": 0.0593,
+    "Plebella": 0.0041,
+    "Nutricline Bobber": 0.1389,
+    "Needle Drifter": 0.2944,
+    "Laqueella": 0.0094,
+    "Bloomeater": 0.1602,
+    "Pogella": 0.1754,
+    "Vagastella": 0.0327,
+    "Cunabella": 0.1257
+   }
+  },
+  {
+   "night": 5,
+   "s": {
+    "Noctilla": 0.0489,
+    "Plebella": 0.0039,
+    "Nutricline Bobber": 0.256,
+    "Needle Drifter": 0.2989,
+    "Laqueella": 0.0083,
+    "Bloomeater": 0.1257,
+    "Pogella": 0.1401,
+    "Vagastella": 0.0235,
+    "Cunabella": 0.0947
+   }
+  },
+  {
+   "night": 6,
+   "s": {
+    "Noctilla": 0.0396,
+    "Plebella": 0.0027,
+    "Nutricline Bobber": 0.366,
+    "Needle Drifter": 0.2513,
+    "Bloomeater": 0.1101,
+    "Raptilla 2": 0.0158,
+    "Pogella": 0.1155,
+    "Vagastella": 0.0165,
+    "Cunabella": 0.0739,
+    "Azotella": 0.0086
+   }
+  },
+  {
+   "night": 7,
+   "s": {
+    "Noctilla": 0.0308,
+    "Nutricline Bobber": 0.3391,
+    "Deepdweller II": 0.0222,
+    "Needle Drifter": 0.246,
+    "Bloomeater": 0.1424,
+    "Pogella": 0.1152,
+    "Vagastella": 0.017,
+    "Cunabella": 0.0709,
+    "Azotella": 0.0049,
+    "Ricinella": 0.0115
+   }
+  },
+  {
+   "night": 8,
+   "s": {
+    "Noctilla": 0.0284,
+    "Nutricline Bobber": 0.291,
+    "Deepdweller II": 0.0115,
+    "Needle Drifter": 0.299,
+    "Bloomeater": 0.1471,
+    "Pogella": 0.1235,
+    "Vagastella": 0.0201,
+    "Cunabella": 0.0795
+   }
+  },
+  {
+   "night": 9,
+   "s": {
+    "Noctilla": 0.0294,
+    "Nutricline Bobber": 0.1828,
+    "Deepdweller II": 0.0054,
+    "Needle Drifter": 0.3699,
+    "Laqueella": 0.0143,
+    "Bloomeater": 0.1753,
+    "Pogella": 0.1414,
+    "Vagastella": 0.0243,
+    "Cunabella": 0.0573
+   }
+  },
+  {
+   "night": 10,
+   "s": {
+    "Noctilla": 0.0281,
+    "Plebella": 0.0058,
+    "Nutricline Bobber": 0.1658,
+    "Deepdweller II": 0.0046,
+    "Needle Drifter": 0.4043,
+    "Laqueella": 0.0145,
+    "Bloomeater": 0.1626,
+    "Raptilla 2": 0.0103,
+    "Pogella": 0.1326,
+    "Vagastella": 0.0205,
+    "Cunabella": 0.0509
+   }
+  },
+  {
+   "night": 11,
+   "s": {
+    "Noctilla": 0.0219,
+    "Plebella": 0.0048,
+    "Nutricline Bobber": 0.2168,
+    "Deepdweller II": 0.0038,
+    "Needle Drifter": 0.4462,
+    "Laqueella": 0.0168,
+    "Bloomeater": 0.097,
+    "Raptilla 2": 0.0063,
+    "Pogella": 0.1056,
+    "Vagastella": 0.0156,
+    "Cunabella": 0.0417,
+    "Azotella": 0.0044,
+    "Ricinella": 0.0191
+   }
+  },
+  {
+   "night": 12,
+   "s": {
+    "Noctilla": 0.0246,
+    "Plebella": 0.0027,
+    "Nutricline Bobber": 0.1343,
+    "Deepdweller II": 0.0036,
+    "Needle Drifter": 0.572,
+    "Laqueella": 0.0123,
+    "Bloomeater": 0.0651,
+    "Pogella": 0.109,
+    "Vagastella": 0.0093,
+    "Cunabella": 0.042,
+    "Azotella": 0.0014,
+    "Ricinella": 0.0235
+   }
+  },
+  {
+   "night": 13,
+   "s": {
+    "Noctilla": 0.02,
+    "Plebella": 0.0025,
+    "Nutricline Bobber": 0.135,
+    "Deepdweller II": 0.0032,
+    "Needle Drifter": 0.6132,
+    "Laqueella": 0.0094,
+    "Bloomeater": 0.0591,
+    "Pogella": 0.1006,
+    "Vagastella": 0.0086,
+    "Cunabella": 0.0416,
+    "Ricinella": 0.0067
+   }
+  },
+  {
+   "night": 14,
+   "s": {
+    "Noctilla": 0.016,
+    "Plebella": 0.002,
+    "Nutricline Bobber": 0.1642,
+    "Needle Drifter": 0.6335,
+    "Bloomeater": 0.0454,
+    "Pogella": 0.09,
+    "Vagastella": 0.007,
+    "Cunabella": 0.0359,
+    "Ricinella": 0.0061
+   }
+  },
+  {
+   "night": 15,
+   "s": {
+    "Noctilla": 0.0133,
+    "Nutricline Bobber": 0.1405,
+    "Needle Drifter": 0.6654,
+    "Bloomeater": 0.047,
+    "Raptilla 2": 0.0042,
+    "Pogella": 0.0873,
+    "Cunabella": 0.036,
+    "Ricinella": 0.0062
+   }
+  },
+  {
+   "night": 16,
+   "s": {
+    "Noctilla": 0.0132,
+    "Nutricline Bobber": 0.0662,
+    "Needle Drifter": 0.696,
+    "Bloomeater": 0.0465,
+    "Raptilla 2": 0.0015,
+    "Pogella": 0.1225,
+    "Cunabella": 0.0483,
+    "Azotella": 0.0031,
+    "Ricinella": 0.0026
+   }
+  }
+ ],
+ "past": [],
+ "lost": [],
+ "queue": []
+}
